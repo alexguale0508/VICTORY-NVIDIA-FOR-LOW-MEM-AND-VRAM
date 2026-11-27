@@ -1,5 +1,9 @@
 # VIctory on NVIDIA
 
+This repository is based on [VIctory-NVIDIA by trustno1-coder](https://github.com/trustno1-coder/VIctory-NVIDIA),
+which builds on [foxhound by readmet3xt-lab](https://github.com/readmet3xt-lab/foxhound)
+and the original [VIctory by Marvisak and contributors](https://github.com/Marvisak/VIctory).
+
 This community snapshot adds faster Xbox texture conversion, cheaper reuse of
 CPU/GPU copy buffers, and two wave64 compute shader translations validated on
 an RTX 3060 Ti. See the [test notes and first-run shader precompilation
